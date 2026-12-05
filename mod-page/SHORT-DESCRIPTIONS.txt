@@ -1,0 +1,5 @@
+DE (102/128):
+Gebäude im selbst gewählten Bereich abbauen: zwei Ecken, einstellbare Höhe, Vorschau und Schutzfilter.
+
+EN (107/128):
+Dismantle buildings in a custom area with two corners, adjustable height, a clear preview and keep filters.
